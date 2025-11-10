@@ -1,0 +1,4 @@
+repository "TAProjectHadesCP/TAProjectHadesCP@18967099112216@cloud"
+  path "/"
+    br "/main"
+    co "/main"
